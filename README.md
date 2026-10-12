@@ -35,6 +35,8 @@ fundamentals, not just collecting a certificate.
   review questions.
 - [Module 08 - The Internet Protocol](modules/module-08.md): why
   addresses exist, octets, network vs host, masks.
+- [Module 09 - IPv4 and Network Segmentation](modules/module-09.md):
+  unicast to multicast, private addresses, NAT, subnetting.
 
 ## Labs
 
