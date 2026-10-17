@@ -37,6 +37,8 @@ fundamentals, not just collecting a certificate.
   addresses exist, octets, network vs host, masks.
 - [Module 09 - IPv4 and Network Segmentation](modules/module-09.md):
   unicast to multicast, private addresses, NAT, subnetting.
+- [Module 10 - IPv6 Addressing Formats and Rules](modules/module-10.md):
+  why IPv6, coexistence, hex and hextets, shortening rules, tunneling.
 
 ## Labs
 
