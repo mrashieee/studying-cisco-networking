@@ -18,7 +18,7 @@
 
 ### Data Types
 
-- **Volunteer Data**: Data that we intentionally or consciously provide.
+- **Volunteered Data**: Data that we intentionally or consciously provide.
 - **Inferred Data**: Data that is predicted from other available data.
 - **Observed Data**: Data that is collected by observing our
   behaviour, actions or activities.

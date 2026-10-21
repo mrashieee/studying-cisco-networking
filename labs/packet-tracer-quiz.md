@@ -34,10 +34,9 @@ out. When your PC wants an address outside its subnet, it doesn't
 try to find it directly. It hands the packet to the gateway and the
 router takes it from there.
 
-That's also why no device ever gets the gateway's address. It's
-already taken - it belongs to the router's interface on that LAN.
-
-Give it to a PC and you get two machines claiming one IP, which
-breaks both (same as any duplicate IP). DHCP knows this too, which
-is why the pool it hands out skips the gateway (usually .1 or .254
-is reserved for it).
+That's also why a healthy DHCP pool won't hand out the gateway's
+address. It's already taken - it belongs to the router's interface on
+that LAN. Give it to a PC and you get two machines claiming one IP,
+which breaks both (same as any duplicate IP). DHCP is configured to
+skip it (usually .1 or .254 is reserved for the gateway), though a
+static misconfiguration can still create a duplicate.

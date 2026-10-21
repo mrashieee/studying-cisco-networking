@@ -110,13 +110,13 @@ a wireless AP (Access Point) for wireless devices.
 ## Assessment Questions
 
 1. What type of network is defined by two computers that can both send
-   and recieve requests for resources?  
+   and receive requests for resources?  
    Ans: Peer-to-Peer
 
 2. What are two functions of end devices on a network?  
-   Ans: They are the interface between humand and the communication
-   newtork.  
-   They originate the data that flows throught the network.
+   Ans: They are the interface between human and the communication
+   network.  
+   They originate the data that flows through the network.
 
 3. A home user is looking for an ISP connection that provides high
    speed digital transmission over regular phone lines. What ISP
@@ -142,8 +142,8 @@ a wireless AP (Access Point) for wireless devices.
    Ans: Server
 
 9. What is an advantage of the peer-to-peer network model?  
-   Ans: Ease to setup.  
+   Ans: Ease of setup.  
 
 10. What is characteristic of a peer-to-peer application?  
-	Ans: Eachdevice using the application provides a user interface
+	Ans: Each device using the application provides a user interface
 	and runs a background service.
