@@ -25,12 +25,16 @@ Fields are:
 - **Length/Type (2 bytes)**: says how long the data is, or which
   upper-layer protocol it carries.
 
-- **Data (46-1500)**: the actual payload - the packet from above,
+- **Data (46-1500 bytes)**: the actual payload - the packet from above,
   padded if too short, capped if too long.
 
 - **Frame Check Sequence (4 bytes)**: checksum of the frame. The
   receiver recomputes it - mismatch means the frame got damaged
   and gets dropped.
+
+**Note**: The preamble and SFD are physical-layer framing on the wire;
+the 802.3 frame proper starts at the destination MAC address. The
+course lists them as frame fields, so they stay in this list.
 
 ## Encapsulation
 
