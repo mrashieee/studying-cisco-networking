@@ -1,4 +1,4 @@
-# Checkpoint Exam
+# Checkpoint Exam 1 — Modules 1–4
 
 1. How many unique values are possible using a single binary digit?  
    Ans: 2

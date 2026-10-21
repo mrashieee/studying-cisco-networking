@@ -1,6 +1,6 @@
-# Checkpoint Exam
+# Checkpoint Exam 2 — Modules 5–7
 
-1. Which two OSI model model layers have the same functionality as two
+1. Which two OSI model layers have the same functionality as two
    layers of the TCP/IP model?  
    Ans: Network and transport
 
@@ -19,7 +19,7 @@
 
 4. Match the protocol function to the description while taking into
    consideration that a network client is visiting a web site.  
-   Ans: Application Protocol: Governing th way a web server and a web
+   Ans: Application Protocol: Governing the way a web server and a web
    client interact.  
    Transport Protocol: Managing the individual conversations between
    web servers and web clients.  
@@ -41,7 +41,7 @@
 
 8. Which two applications are suitable for deploying coaxial cables?  
    Ans: To connect a TV set to the wall plug at home and to connect
-   various componennts in a communication system.
+   various components in a communication system.
 
 9. Which data encoding technology is used in fiber-optic cables?  
    Ans: Pulses of light
@@ -53,7 +53,7 @@
     and telephone companies?  
 	Ans: Fiber-optic cable
 
-12. Two issues of fiber optic media?  
+12. What are two issues with fiber-optic media?  
 	Ans: Fiber-optic is more expensive than copper cabling and
     requires different termination and splicing expertise from what
     copper cabling requires.
@@ -75,3 +75,5 @@
 17. Which type of address does a switch use to build the MAC address
     table?  
 	Ans: Source MAC address.
+
+**Note**: Q15 and Q17 cover the same concept (source MAC address).
