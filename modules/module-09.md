@@ -16,7 +16,7 @@ Unicast transmission refers to one device sending a message to one
 device in one-to-one communications. It has a destination IP address
 that is unicast which goes to a single recipient. A source IP address
 can only be a unicast address, because the packet can only originate
-from a single source. This is whether the destination IP is a unicast,
+from a single source. This is true whether the destination IP is a unicast,
 broadcast, or multicast.
 
 ### Broadcast
@@ -68,9 +68,9 @@ to go out on the internet. There are many blocks of addresses called
 private addresses that are used by most organizations to assign IPv4
 addresses to their internal network.
 
-There are addresses used to route globally between internet service
-provider (ISP) and your routers. However like we said we can't use all
-the IPv4 addresses on the internet.
+Some addresses are used to route traffic globally between internet
+service providers (ISPs) and your routers. However, as we said, we
+can't use all the IPv4 addresses on the internet.
 
 In the mid-1990s, with the introduction of the World Wide Web (WWW),
 private IPv4 addresses were introduced because of the depletion of
@@ -93,13 +93,13 @@ referred to as RFC 1918 address space.
 #### Private IPv4 Addresses and Network Address Translation (NAT)
 
 Most internal networks use private IPv4 addresses for addressing all
-intranet devices including hosts and routers. However private
-addresses are not globally routable. So packet's source address must
-be filtered (discarded) and translated to a public address before
-forwarding the packet to an ISP. The ISP translates the private source
-to a public one using NAT, usually on the router joining the inside
-network to the ISP. Private addresses get translated before anything
-routes outward.
+intranet devices including hosts and routers. However, private
+addresses are not globally routable. So the packet's source address
+must be translated to a public address before the packet is forwarded
+to an ISP. NAT is usually performed by the edge router that joins the
+inside network to the ISP (the course says "the ISP translates"; in
+practice the customer-side edge router does the translation). Private
+addresses get translated before anything routes outward.
 
 ### Special Use IPv4 Addresses
 
@@ -139,24 +139,27 @@ Back in 1981 addresses were assigned using classful addressing defined
 in RFC 790. The RFC divided the unicast ranges into specific classes
 as follows:
 
-- **Class A(0.0.0.0/8 to 127.0.0.0/8)**: Designed to support extremely
+- **Class A (0.0.0.0/8 to 127.0.0.0/8)**: Designed to support extremely
   large networks with more than 16 million host addresses. It used a
   fixed /8 prefix with the first octet to indicate the network address
   and the remaining three octets for host addresses.
 
-- **Class B(128.0.0.0/16 to 191.255.0.0/16)**: Designed to support
+- **Class B (128.0.0.0/16 to 191.255.0.0/16)**: Designed to support
   moderately large networks with approximately 65,000 host
   addresses. It used /16 prefix with first two octets to indicate the
   network address and the remaining two octets for host addresses.
 
-- **Class C(192.0.0.0/24 to 223.255.255.0/24)**: Designed to support
+- **Class C (192.0.0.0/24 to 223.255.255.0/24)**: Designed to support
   small networks with 254 hosts. It used a fixed /24 prefix with the
   first three octets to indicate the network address and the remaining
   octet for host addresses.
 
-- **Class D(224.0.0.0 to 239.0.0.0)**: multicast address.
+- **Class D (224.0.0.0 to 239.255.255.255)**: multicast address. (The
+  course abbreviates the top end as 239.0.0.0.)
 
-- **Class E(240.0.0.0 to 255.0.0.0)**: for experiments. (Unusable addresses)
+- **Class E (240.0.0.0 to 255.255.255.255)**: for experiments.
+  (Unusable addresses; the course abbreviates the top end as
+  255.0.0.0.)
 
 Back then few computers were online, so fixed sizes worked. But Class
 A alone swallowed half of all IPv4 space while most of it sat
@@ -183,7 +186,7 @@ RIRs:
 - **APNIC (Asia Pacific Network Information Centre)**: Asia/Pacific
   Region
 
-- **ARIN (American Registry Network Information Centre)**: North
+- **ARIN (American Registry for Internet Numbers)**: North
   America Region
 
 - **LACNIC (Regional Latin-American and Caribbean IP Address
@@ -205,18 +208,17 @@ network to discover the associated MAC address. A host typically
 acquires its IPv4 address using the Dynamic Host Configuration
 Protocol (DHCP) which sends broadcasts on the local network to locate
 a DHCP server. Switches send broadcasts out all interfaces except the
-one it was received on. Routers do not forward broadcasts. Therefore
-each router interface connects to a broadcast domain and only sends
-within that specific broadcast domain.
+one it was received on. Routers do not forward broadcasts. Therefore,
+each router interface is a boundary between broadcast domains, and
+broadcasts are only propagated within each domain.
 
 #### Problems with Large Broadcast Domain
 
-Problem with a large broadcast domain in these hosts can generate
-excessive broadcasts and negatively affect the network. It could
-generate an excess amount of broadcast traffic. This results in slow
-network operations due to the significant amount of traffic it can
-cause, and slow device operations because a device must accept and
-process each broadcast packet.
+A problem with a large broadcast domain is that these hosts can
+generate excessive broadcasts and negatively affect the network. This
+results in slow network operations due to the significant amount of
+traffic it can cause, and slow device operations because a device must
+accept and process each broadcast packet.
 
 #### Solution for Large Broadcast Domains
 
