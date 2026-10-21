@@ -89,8 +89,10 @@ configure:
 use ac (Wi-Fi 5), ax (Wi-Fi 6), be (Wi-Fi 7) instead.)
 
 - **Network Name (Service Set Identifier)**: the name of the wireless
-  network (WLAN). Case-sensitive, up to 32 characters, sent in every
-  frame header. Devices must know it to join.
+  network (WLAN). Case-sensitive, up to 32 characters. It is advertised
+  in beacon/management frames (the course says "header of all frames";
+  technically the SSID is not in every data-frame header). Devices must
+  know it to join.
 
 - **SSID Broadcast**: the router sends its name out so it shows in
   scans. Turning it off hides the network, but you can still join by
