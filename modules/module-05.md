@@ -154,15 +154,15 @@ troubleshooting.
 ## OSI and TCP/IP Model Comparison
 
 The TCP/IP model is a method for visualizing the interactions between
-different protocols, it does not describe how general functions that
-are necessary for all networking communications. It only describes the
-networking functions specific to those protocols in use in the TCP/IP
-protocol suite. OSI layers describe them more indepth of what all
-protocols are used. Because of this transport and network layers are
-contained as transport and internet layers in TCP/IP model, but the
-network access and application layers from TCP/IP are further divided
-in the OSI model to describe the discrete functions that occur in
-these layers.
+different protocols. It does not describe the general functions that
+are necessary for all networking communications; it only describes the
+networking functions specific to the protocols in use in the TCP/IP
+protocol suite. The OSI layers describe in more depth which protocols
+are used. Because of this, the OSI transport and network layers
+correspond to the transport and internet layers in the TCP/IP model,
+while the TCP/IP network access and application layers are further
+divided in the OSI model to describe the discrete functions that occur
+in those layers.
 
 ```
 OSI (7 layers)              TCP/IP (4 layers)
