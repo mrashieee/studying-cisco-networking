@@ -12,13 +12,16 @@ than just larger addresses. One example is Internet Control Message
 Protocol version 6 (ICMPv6), which includes address resolution and
 address autoconfiguration not found in ICMP for IPv4 (ICMPv4).
 
-- **APNIC (Asia-Pacific Network Information Centre)**: June 2014
+- **APNIC (Asia-Pacific Network Information Centre)**: April 2011
 - **RIPE NCC (Réseaux IP Européens Network Coordination Centre)**:
   September 2012
 - **ARIN (American Registry for Internet Numbers)**: July 2015
 - **LACNIC (Latin America and Caribbean Network Information Centre)**:
-  April 2011
+  June 2014
 - **AfriNIC (African Network Information Centre)**: 2020
+
+**Note**: ARIN's full depletion is often dated September 2015; the
+course uses July 2015, when large requests stopped.
 
 IPv4 only has about 4.3 billion addresses. Private addresses and NAT
 stretched that out, but NAT breaks a lot of stuff. It messes up
@@ -26,10 +29,10 @@ peer-to-peer, adds latency, and apps hate dealing with it. So everyone
 is moving to IPv6. Phone companies lead the way, most of their traffic
 is IPv6 now. Big sites like YouTube, Facebook, and Netflix are there
 too, and some companies run IPv6-only inside their own walls. Then
-there is all **Internet of Things (IoT)** devices which need internet as
-well, stuff like sensor equipped, internet-ready devices of tomorrow
-will include everything from automobiles and biomedical devices, to
-household appliances and natural ecosystems.
+there are all the **Internet of Things (IoT)** devices that need internet
+as well. The sensor-equipped, internet-ready devices of tomorrow will
+include everything from automobiles and biomedical devices to household
+appliances and natural ecosystems.
 
 Because of the increasing internet population, the time has come to
 begin the transition to IPv6.
@@ -71,8 +74,8 @@ sixteen number system uses the digits 0 to 9 and the letters A to F:
                     10 11 12 13 14 15  
 ```
 
-These 16 digits are represented as hextets allowing us to represent
-these massive addresses in much more readable format.
+Groups of four hex digits form hextets, which let us represent these
+massive addresses in a much more readable format.
 
 ## IPv6 Addressing Formats
 
@@ -81,7 +84,7 @@ these massive addresses in much more readable format.
 IPv6 addresses are much larger than IPv4 addresses. IPv6 addresses are
 128 bits in length and written as a string of hexadecimal
 values. Every four bits is represented by a single hexadecimal digit;
-for a total of 32 hexadecimal values. IPv6 addresses are not
+for a total of 32 hexadecimal digits. IPv6 addresses are not
 case-sensitive and can be written in either lowercase or uppercase.
 
 ```
@@ -105,10 +108,10 @@ ffff ffff ffff ffff ffff ffff ffff ffff
 
 The previous figure also shows that the preferred format for writing
 an IPv6 address is x:x:x:x:x:x:x:x, with each "x" consisting of four
-hexadecimal values. The term octet refers to the eight bits of an IPv4
-address. In IPv6, a hextet is the unofficial term used to refer to a
-segment of 16 bits, or four hexadecimal values. Each "x" is a single
-hextet which is 16 bits or four hexadecimal digits.
+hexadecimal digits. An octet is eight bits (IPv4 uses four of them). In
+IPv6, a hextet is the unofficial term used to refer to a segment of 16
+bits, or four hexadecimal digits. Each "x" is a single hextet which is
+16 bits or four hexadecimal digits.
 
 Preferred format means that you write IPv6 address using all 32
 hexadecimal digits. It does not necessarily mean that it is the ideal
@@ -132,7 +135,7 @@ fe80:0000:0000:0000:c012:9aff:fe9a:19ac
 
 ### Rule 1: Omit Leading Zeroes
 
-Omiting any leading 0s in any hextet will help to reduce the notation
+Omitting any leading 0s in any hextet will help to reduce the notation
 of IPv6 addresses. As in:
 
 - 01ab can be represented as 1ab  
@@ -141,12 +144,12 @@ of IPv6 addresses. As in:
 - 00a0 can be represented as a0  
 
 **Note**: This rule only applies to leading 0s, NOT to trailing 0s,
-otherwise the address would be ambigous and hard to represent.
+otherwise the address would be ambiguous and hard to represent.
 
 ### Rule 2: Double Colon
 
 Double colon (::) can replace any single, contiguous string of one or
-more 16-bit hextets consisting all zeroes. As in:
+more 16-bit hextets consisting of all zeroes. As in:
 
 - 2001:db8:cafe:1:0:0:0:1 could be represented as 2001:db8:cafe:1::1  
 
@@ -197,7 +200,7 @@ Compressed: 2001:db8::8:0:0:7
    Ans: 128 bits
 
 9. Which technology enables devices in an IPv6-only network to
-   communicate with devices is an IPv4-only network?  
+   communicate with devices in an IPv4-only network?  
    Ans: NAT64 (It is called NAT 64 because it is NAT between IPv6 and
    IPv4)
 
