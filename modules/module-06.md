@@ -38,7 +38,7 @@ Generally network media is chosen by four main criteria:
   surrounded by a layer of insulation, braided metal shielding, and a
   protective jacket. It is used as a high-frequency transmission line
   to carry high-frequency or broadband signals. TV coax uses screw-on
-  F-connectors. They lock tight, keep the shielding unbroken, and hold
+  F-connectors. They lock tightly, keep the shielding unbroken, and hold
   the impedance steady.
 
 - **Fiber-Optic Cable**: It can be either glass or plastic with a
