@@ -143,8 +143,8 @@ network.
 
 6. What is the advantage of using DHCP to assign addresses to mobile
    devices?  
-   Ans: Address leases are temporary and are returned to the pool when
-   the device is turned off.  
+   Ans: Address leases are temporary, so an address can be reused by
+   another device after the lease expires or the client releases it.  
 
 7. Which type of server dynamically assigns an IP address to a host?  
    Ans: DHCP  
