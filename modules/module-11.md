@@ -150,7 +150,7 @@ network.
    Ans: DHCP  
 
 8. Which three statements describe a DHCP Discover message?  
-   Ans:  
+   Ans:
    - The message comes from a client seeking an IP address.  
    - All hosts receive the message but only a DHCP server replies.  
    - The destination IP address is 255.255.255.255.  
