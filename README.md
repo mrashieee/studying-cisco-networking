@@ -41,7 +41,9 @@ fundamentals, not just collecting a certificate.
   why IPv6, coexistence, hex and hextets, shortening rules, tunneling,
   translation (NAT64).
 - [Module 11 - Dynamic Addressing with DHCP](modules/module-11.md):
-  static vs dynamic addressing, DHCP (in progress).
+  static vs dynamic addressing, DHCP servers, DHCPv4 operation.
+- [Checkpoint Exam 3](modules/checkpoint-exam-3.md): modules 8-11
+  review questions.
 
 ## Labs
 
